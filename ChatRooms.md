@@ -8,7 +8,7 @@ one server can have multiple chatrooms and every member of server can create the
 
 # Creating a chatroom
 
--> To create a chatroom, you first need a house so if you don't have any house then see [creating a house](https://google.com) then follow this procedure.
+-> To create a chatroom, you first need a house so if you don't have any house then see [creating a house](https://github.com/shivam1317/Chat-Society/wiki/Houses#creating-a-house) then follow this procedure.
 
 **You can create a chatroom by following these simple steps:**
 
