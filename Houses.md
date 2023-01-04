@@ -21,7 +21,7 @@ houses are the collection of chatrooms where you can create multiple chatrooms. 
 
 **To invite people in your house, follow these steps:**
 
-1. Once you have created your house, click on it and then create one room inside it. (if you don't know how to create chatroom then follow [creating a chatroom](https://github.com/KYogesh20/Chat-App/wiki/ChatRooms#creating-a-chatroom)).
+1. Once you have created your house, click on it and then create one room inside it. (if you don't know how to create chatroom then follow [creating a chatroom](https://github.com/shivam1317/Chat-Society/wiki/ChatRooms#creating-a-chatroom)).
 
 2. Now click on the created chatroom and click on `invite` button on chat header.
 
